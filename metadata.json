@@ -1,0 +1,6 @@
+{
+  "name": "Classic Snake 3035",
+  "description": "Classic level-based Nokia Snake game with 8 unlockable maze levels, smooth gliding motion, keyboard arrows, and responsive touch controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Chakra Petch", system-ui, sans-serif;
+  --font-pixel: "Silkscreen", monospace;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #11181e;
+    color: #e6eaee;
+    font-family: "Chakra Petch", system-ui, sans-serif;
+    overscroll-behavior: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  button {
+    touch-action: manipulation;
+  }
+}
+
+.studio-backdrop {
+  background-color: #12161a;
+  background-image:
+    radial-gradient(circle at 30% 25%, rgba(139, 172, 15, 0.08), transparent 52%),
+    radial-gradient(circle at 80% 80%, rgba(74, 88, 104, 0.14), transparent 55%),
+    linear-gradient(180deg, #161b20 0%, #0f1317 100%);
+}
+
+.nokia-shell {
+  background: linear-gradient(165deg, #3b4450 0%, #2a313b 42%, #1d2229 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.2),
+    inset 0 -3px 8px rgba(0, 0, 0, 0.45),
+    0 24px 48px -12px rgba(0, 0, 0, 0.72),
+    0 8px 20px -4px rgba(0, 0, 0, 0.5);
+}
+
+.lcd-bezel {
+  background: linear-gradient(180deg, #15191e 0%, #20262e 100%);
+  box-shadow:
+    inset 0 3px 10px rgba(0, 0, 0, 0.75),
+    0 1px 0 rgba(255, 255, 255, 0.09);
+}
+
+.lcd-glass-sheen {
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.11) 0%,
+    rgba(255, 255, 255, 0.02) 34%,
+    transparent 52%
+  );
+  pointer-events: none;
+}
+
+.tactile-key {
+  background: linear-gradient(180deg, #4b5563 0%, #323a45 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.22),
+    inset 0 -2px 0 rgba(0, 0, 0, 0.4),
+    0 3px 6px rgba(0, 0, 0, 0.45);
+  transition: transform 60ms ease, filter 80ms ease, box-shadow 60ms ease;
+}
+
+.tactile-key:hover {
+  filter: brightness(1.08);
+}
+
+.tactile-key:active,
+.tactile-key[data-pressed="true"] {
+  transform: translateY(2px) scale(0.96);
+  box-shadow:
+    inset 0 2px 4px rgba(0, 0, 0, 0.5),
+    0 1px 2px rgba(0, 0, 0, 0.35);
+}
+
+.tactile-soft-key {
+  background: linear-gradient(180deg, #3c4654 0%, #272e38 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.18),
+    0 2px 4px rgba(0, 0, 0, 0.4);
+  transition: transform 60ms ease, filter 80ms ease;
+}
+
+.tactile-soft-key:hover {
+  filter: brightness(1.1);
+}
+
+.tactile-soft-key:active {
+  transform: translateY(1px) scale(0.97);
+}
