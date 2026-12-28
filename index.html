@@ -3,23 +3,69 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
-    <meta name="theme-color" content="#121C25" />
+    <meta name="theme-color" content="#101D25" />
+    <meta name="application-name" content="Snake 1.3" />
+    <meta name="author" content="Snake 1.3" />
+    <meta name="keywords" content="Snake 1.3, classic snake game, Nokia snake, retro LCD snake, level snake game, arcade game, offline PWA game" />
+    <meta name="robots" content="index, follow" />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <meta name="apple-mobile-web-app-title" content="Snake 1.3" />
-    <title>Snake 1.3</title>
-    <meta name="description" content="Classic level-based Nokia Snake game with 8 unlockable maze levels, smooth gliding motion, keyboard arrows, and responsive touch controls." />
-    <meta property="og:title" content="Snake 1.3" />
-    <meta property="og:description" content="Classic level-based Nokia Snake game with 8 unlockable maze levels, smooth gliding motion, keyboard arrows, and responsive touch controls." />
+    <meta name="msapplication-TileColor" content="#101D25" />
+    <meta name="msapplication-TileImage" content="/pwa-192x192.png" />
+
+    <title>Snake 1.3 – Classic Retro LCD Level Snake Game</title>
+    <meta name="description" content="Play Snake 1.3, a classic retro LCD Snake game with 8 unlockable maze levels, smooth gliding motion, bonus bugs, 3 backlight themes, and offline play." />
+
+    <!-- OpenGraph Social Card -->
     <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Snake 1.3" />
+    <meta property="og:title" content="Snake 1.3 – Classic Retro LCD Level Snake Game" />
+    <meta property="og:description" content="Play Snake 1.3, a classic retro LCD Snake game with 8 unlockable maze levels, smooth gliding motion, bonus bugs, 3 backlight themes, and offline play." />
     <meta property="og:image" content="/logo.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="512" />
+    <meta property="og:image:height" content="512" />
+    <meta property="og:image:alt" content="Snake 1.3 retro olive-green LCD app icon" />
+
+    <!-- Twitter / X Social Card -->
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Snake 1.3 – Classic Retro LCD Level Snake Game" />
+    <meta name="twitter:description" content="Play Snake 1.3, a classic retro LCD Snake game with 8 unlockable maze levels, smooth gliding motion, bonus bugs, 3 backlight themes, and offline play." />
+    <meta name="twitter:image" content="/logo.png" />
+    <meta name="twitter:image:alt" content="Snake 1.3 retro olive-green LCD app icon" />
+
+    <!-- PWA Manifest & Icons -->
     <link rel="manifest" href="/manifest.json" />
     <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png" />
     <link rel="icon" type="image/png" sizes="192x192" href="/pwa-192x192.png" />
     <link rel="icon" type="image/png" sizes="512x512" href="/pwa-512x512.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+
+    <!-- Structured Data (Schema.org VideoGame) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "VideoGame",
+        "name": "Snake 1.3",
+        "alternateName": "Classic Snake 1.3",
+        "description": "Snake 1.3 is a classic retro LCD Snake arcade game with 8 unlockable maze levels, smooth gliding and pixel motion modes, bonus bugs, 3 backlight themes (Green, Amber, Blue), adjustable Easy/Classic/Fast speeds, keyboard and touch D-pad controls, swipe steering, saved high scores, and offline play.",
+        "genre": ["Arcade", "Retro", "Casual"],
+        "gamePlatform": ["Web Browser", "Android", "iOS", "Desktop"],
+        "applicationCategory": "Game",
+        "operatingSystem": "All",
+        "playMode": "SinglePlayer",
+        "image": "/logo.png",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
+
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=JetBrains+Mono:wght@500;700&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet" />
